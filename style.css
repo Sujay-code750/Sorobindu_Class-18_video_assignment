@@ -1,0 +1,571 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+a {
+  font-family: "Work Sans", sans-serif;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+span {
+  display: inline-block;
+}
+.textCenter {
+  text-align: center !important;
+}
+.textRight {
+  text-align: right;
+}
+img {
+  max-width: 100%;
+}
+.container {
+  width: 1200px;
+  margin: auto;
+}
+.left {
+  float: left;
+  box-sizing: border-box;
+}
+.right {
+  float: right;
+  box-sizing: border-box;
+}
+.clearFix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.fixText h1 {
+  font-size: 55px;
+  font-weight: 500;
+}
+.fixText p {
+  color: #767676;
+  padding: 30px;
+  font-size: 20px;
+}
+
+/* header section */
+
+.headerSection {
+  border-bottom: 2px solid #ddd;
+  background-color: #fff;
+  position: fixed;
+  z-index: 99;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.headerSection .logo {
+  width: 30%;
+  margin-top: 10px;
+}
+.headerSection .logo img {
+  width: 60px;
+}
+.headerSection .logo a {
+  color: #000;
+}
+.headerSection .logo span h1 {
+  font-weight: 500;
+  line-height: 20px;
+  font-size: 28px;
+  position: relative;
+  top: -25px;
+}
+.headerSection .menu {
+  width: 60%;
+}
+.headerSection .menu li {
+  display: inline-block;
+  padding: 30px 25px;
+  position: relative;
+}
+.headerSection .menu li a {
+  color: #000;
+  font-weight: 400;
+  font-size: 18px;
+  transition: 0.4s;
+}
+.headerSection .menu li:hover > a {
+  color: #6278df;
+}
+.headerSection .button {
+  width: 10%;
+}
+.headerSection .button a {
+  color: #6278df;
+  border: 2px solid #6278df;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: 0.4s;
+  margin-top: 20px;
+}
+.headerSection .button a:hover {
+  color: #fff;
+  background-color: #6278df;
+}
+
+/* header dropdown menu */
+
+.headerSection .menu li ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+  width: 280px;
+  transform: scaleY(0);
+  background-color: #fff;
+  transform-origin: top center;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  z-index: 20;
+}
+.headerSection .menu li ul li {
+  display: inline-block;
+}
+.headerSection .menu li:hover ul {
+  opacity: 1;
+  visibility: visible;
+  transform: scaleY(1);
+}
+
+/* banner Section */
+
+.bannerSection {
+  background: url(https://www.telstra.com.au/content/dam/tcom/lego/2021/connected/header-desktop-TEL1724-phone-replacement-764x400.jpg) no-repeat 0px -120px;
+  background-size: cover;
+  padding: 300px 0;
+  position: relative;
+  color: #fff;
+  z-index: 1;
+  margin-top: 82px;
+}
+.bannerSection::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+.bannerSection h3 {
+  font-size: 25px;
+  font-weight: 400;
+}
+.bannerSection h1 {
+  font-size: 55px;
+  margin: 30px 0;
+}
+.btn {
+  background-color: #fff;
+  padding: 20px 30px;
+  color: #7d7d7d;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 5px;
+  margin: 0 5px;
+  transition: 0.4s;
+}
+.btn:hover {
+  background-color: #6278df;
+  color: #fff;
+}
+.btn span {
+  margin-right: 5px;
+}
+
+/* video section */
+
+.videoSection {
+  padding: 80px 0;
+  background-color: #f7f9ff;
+}
+.videoSection .video {
+  width: 50%;
+}
+.videoSection .videoText {
+  width: 50%;
+}
+.videoSection .videoText h1 {
+  font-size: 45px;
+  font-weight: 500;
+}
+.videoSection .videoText p {
+  color: #767676;
+  font-size: 19px;
+  line-height: 32px;
+  margin-top: 30px;
+}
+
+/* service section */
+
+.ServiceSection {
+  padding: 100px 0;
+}
+.ServiceSection .serviceGrid {
+  width: 31%;
+  padding: 25px;
+  box-shadow: 3px 3px 21px 0px rgba(0, 0, 0, 0.1);
+  margin: 14px;
+  box-sizing: border-box;
+}
+.ServiceSection .serviceGrid span {
+  color: #6278df;
+  font-size: 40px;
+  font-weight: 700;
+  height: 150px;
+}
+.serviceGrid .icon {
+  width: 20%;
+}
+.serviceGrid .text {
+  width: 80%;
+}
+.ServiceSection .serviceGrid h2 {
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+.ServiceSection .serviceGrid p {
+  color: #767676;
+  font-size: 19px;
+}
+
+/* pricing section */
+
+.pricingSection {
+  background-color: #f7f9ff;
+  padding: 100px 0;
+}
+.pricingSection .fixText p {
+  font-size: 25px;
+  font-weight: 300;
+}
+.pricingSection .pricingTable {
+  width: 32%;
+  margin-right: 2%;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.2);
+  background-color: #fff;
+  transition: 0.4s;
+}
+.pricingSection .pricingTable:last-child {
+  margin-right: 0;
+}
+.pricingSection .pricingTable .topHeading {
+  padding: 20px;
+  border-bottom: 2px solid #000;
+  transition: 0.4s;
+}
+.pricingSection .pricingTable .topHeading span {
+  font-size: 20px;
+  font-weight: 600;
+}
+.pricingSection .pricingTable .topHeading h1 {
+  margin: 20px 0;
+}
+.pricingSection .pricingTable .topHeading p {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.pricingSection .pricingTable .content {
+  padding: 30px;
+}
+.pricingSection .pricingTable .content ul li {
+  font-size: 20px;
+  color: #767676;
+  list-style: none;
+  padding: 20px 0;
+}
+.pricingSection .pricingTable .content ul li span {
+  color: #6278df;
+  margin-right: 10px;
+  font-size: 30px;
+}
+.pricingSection .content .pricingTableButton .btn {
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.2) !important;
+}
+.pricingSection .pricingTable:hover .topHeading {
+  background-color: #6278df;
+  color: #fff;
+}
+.pricingSection .pricingTable:hover .content .pricingTableButton .btn {
+  background-color: #6278df;
+  color: #fff;
+}
+
+/* team section */
+
+.teamSection {
+  padding: 100px 0;
+}
+.teamSection .team {
+  margin-top: 50px;
+  width: 23%;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.2) !important;
+  margin-right: 2%;
+}
+.teamSection .team:last-child {
+  margin-right: 0;
+}
+.teamSection .team img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+.teamSection .team .teamBio {
+  padding: 20px;
+}
+.teamSection .team .teamBio h3 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.teamSection .team .teamBio p {
+  font-size: 18px;
+  color: #767676;
+}
+
+/* newsletter Section */
+
+.newsletterSection {
+  background-color: #f7f9ff;
+
+  padding: 100px 0;
+}
+.newsletterSection .form {
+  margin-top: 50px;
+}
+.newsletterSection .form .one {
+  color: #767676;
+  padding: 20px;
+  outline: none;
+  border-radius: 5px;
+  border: 2px solid #e4e4e4;
+  width: 300px;
+  font-size: 18px;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.2) !important;
+  transition: 0.4s;
+}
+.newsletterSection .form .one:focus {
+  border-radius: 5px;
+  border: 2px solid #000;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.5) !important;
+}
+.newsletterSection .form .two {
+  font-size: 18px;
+  padding: 20px 60px;
+  border: none;
+  background-color: #6278df;
+  border-radius: 5px;
+  color: #fff;
+  margin-left: 5px;
+  border: 2px solid transparent;
+  transition: 0.4s;
+}
+.newsletterSection .form .two:hover {
+  background-color: #fff;
+  color: #6278df;
+  border: 2px solid #6278df;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.5) !important;
+}
+
+/* blog section */
+
+.blogSection {
+  margin: 80px 0;
+  background-color: #fff;
+}
+.blogSection .blog {
+  width: 49%;
+  margin-right: 2%;
+}
+.blogSection .blog:last-child {
+  margin-right: 0;
+}
+.blogSection .blog h1 {
+  margin: 50px 0;
+  font-size: 40px;
+}
+.blogSection .blog .topPera {
+  margin-top: 40px;
+}
+.blogSection .blog p {
+  color: #767676;
+  font-size: 20px;
+  line-height: 30px;
+}
+.blogSection .blog .content {
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.5) !important;
+  margin-top: 20px;
+}
+.blogSection .blog .content img {
+  width: 300px;
+  margin-right: 20px;
+}
+.blogSection .blog .content .text {
+  padding: 20px 20px 40px 20px;
+}
+.blogSection .blog .content .text h3 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* testimonianl Section */
+
+.testimonianlSection {
+  padding: 100px 0;
+  background-color: #f7f9ff;
+}
+.testimonianlSection .grid {
+  width: 32%;
+  margin-right: 2%;
+  margin-top: 50px;
+}
+.testimonianlSection .grid:last-child {
+  margin-right: 0;
+}
+.testimonianlSection .grid .topBox {
+  background-color: #fff;
+  padding: 40px;
+  box-shadow: 3px 4px 30px 0 rgba(98, 120, 223, 0.2) !important;
+}
+/* .testimonianlSection .grid .topBox p::before{
+    content: "/f10d";
+    font: var(fa fa-home);
+    font-weight: 600;
+    font-size: 50px;
+
+} */
+.testimonianlSection .grid .topBox p {
+  color: #767676;
+  font-size: 20px;
+  line-height: 40px;
+  position: relative;
+  z-index: 1;
+}
+.testimonianlSection .grid .topBox p::after {
+  content: "";
+  width: 0px;
+  height: 0px;
+  border-style: solid;
+  border-width: 25px 25px 0 25px;
+  border-color: #fff transparent transparent transparent;
+  transform: rotate(0deg);
+  position: absolute;
+  bottom: -64px;
+  left: 130px;
+}
+.testimonianlSection .grid .topBox p span {
+  font-size: 90px;
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  z-index: -1;
+  opacity: 0.2;
+}
+
+.testimonianlSection .grid .content {
+  margin-top: 50px;
+}
+.testimonianlSection .grid .content .image {
+  width: 80px;
+  height: 80px;
+}
+.testimonianlSection .grid .content .image img {
+  border-radius: 50%;
+}
+.testimonianlSection .grid .content .bio {
+  position: relative;
+  bottom: -12px;
+  left: 17px;
+}
+.testimonianlSection .grid .content .bio h3 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.testimonianlSection .grid .content .bio span {
+  color: #767676;
+}
+
+/*  contact Section */
+
+.contactSection {
+    padding: 100px 0;
+}
+.contactSection .mapSec{
+    width: 46%;
+    margin-right: 4%;
+}
+.contactSection .formSec{
+    width: 46%;
+    margin-left: 4%;
+}
+.contactSection .formSec h3{
+    font-size: 25px;
+    font-weight: 500;
+    margin: 30px 0;
+}
+.contactSection .formSec p{
+    color: #767676;
+    font-size: 20px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+.contactSection .formSec .forminput{
+    padding: 15px 20px;
+    font-size: 18px;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+    border: none;
+    /* outline: none; */
+     box-shadow: 0px 0px 30px 0 rgba(98, 120, 223, 0.2) !important;
+     transition: .4s;
+}
+.contactSection .formSec .forminput:focus{
+     box-shadow: 0px 0px 30px 0 rgba(98, 120, 223, 0.7) !important;
+}
+.w100{
+    width: 100%;
+}
+.w50{
+    width: 48%;
+}
+.contactSection .formSec .btn{
+    color: #fff;
+    background-color: #6278df;
+    border-color: #6278df;
+    padding: 19px 80px;
+    transition: .4s;
+}
+.contactSection .formSec .btn:hover{
+    color: #6278df;
+    background-color: #fff;
+      box-shadow: 0px 0px 30px 0 rgba(98, 120, 223, 0.4) !important;
+}
+
+
+/* footer Section */
+
+.footerSection{
+    padding: 30px 0;
+}
+.footerSection{
+    font-size: 20px;
+}
